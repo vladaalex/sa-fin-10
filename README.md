@@ -12,4 +12,4 @@
 
 ## Разработчику
 
-[Задача на прототип](docs/task.md) · [Как принимаем работу](docs/acceptance.md) · [Схемы, доступ и условия запуска](docs/design.md) · [Приемка прототипа](docs/acceptance-review.md)
+[Задача на прототип](docs/task.md) · [Как принимаем работу](docs/acceptance.md) · [Схемы, доступ и условия запуска](docs/design.md) · [Ревью приемки прототипа](docs/acceptance-review.md)
